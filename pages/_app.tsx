@@ -1,8 +1,6 @@
-import "../styles.scss";
+import "../styles/global.css";
 
-// This _app.tsx is here just to enable the SCSS stylesheets
-
-export default function AppWithScss({ Component, pageProps }) {
+export default function AppRoot({ Component, pageProps }) {
   return <Component {...pageProps} />;
 }
 
