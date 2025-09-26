@@ -1,8 +1,9 @@
 import { Company } from '../../../models'
 import _ from 'lodash'
 import fs from 'fs'
+import { NextApiRequest, NextApiResponse } from 'next'
 
-export default async (_req, res) => {
+export default async function handler(_req: NextApiRequest, res: NextApiResponse) {
     const answers = JSON.parse(fs.readFileSync('data.json', 'utf-8'))
     const companies = [] as Company[]
 
@@ -13,6 +14,5 @@ export default async (_req, res) => {
             ...company
         })
     }
-
     return res.status(200).send(companies)
 }

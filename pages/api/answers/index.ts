@@ -1,8 +1,8 @@
 import { Answer, AnswersQuery } from '../../../models'
-
+import { NextApiRequest, NextApiResponse } from 'next'
 import fs from 'fs'
 
-export default async (req, res) => {
+export default async function handler(req: NextApiRequest, res: NextApiResponse) {
     const { isin, start, end, ids, user }: AnswersQuery = req.query
     let answers = JSON.parse(fs.readFileSync('data.json', 'utf-8')) as Answer[]
 
