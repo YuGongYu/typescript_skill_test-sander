@@ -6,7 +6,11 @@
   "scripts": {
     "dev": "next",
     "build": "next build",
-    "start": "next start -p 8080"
+    "start": "next start -p 8080",
+    "lint": "biome lint --write .",
+    "format": "biome format --write .",
+    "check": "biome check --write .",
+    "ci": "biome ci ."
   },
   "repository": {
     "type": "git",
@@ -29,6 +33,7 @@
     "tailwindcss": "4.1.13"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.2.4",
     "@types/lodash": "4.17.4",
     "@types/node": "24.5.2",
     "@types/react": "19.1.13",
