@@ -8,7 +8,7 @@ export interface ScoreByIsinQuery {
 }
 
 export interface AnswersQuery {
-  isin?: string; // ISIN of the target company
+  isin?: string; // ISIN(s) of the target company(s), separated by a comma
   start?: string; // start date of the query
   end?: string; // end date of the query
   ids?: string; // ids of the answers to include, separated by a comma
